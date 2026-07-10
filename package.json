@@ -1,0 +1,20 @@
+{
+  "name": "smallest-backend",
+  "version": "1.0.0",
+  "description": "A minimal Express backend with two JSON endpoints",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "backend",
+    "api"
+  ],
+  "author": "Saanikommu Jagadeshwar Reddy",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
